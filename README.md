@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/branding/app-icon-v1/icon-256.png" alt="typenG icon" width="128" height="128" />
+</p>
+
 # typenG (MVP)
 
 투명 오버레이(Always on top)에서 한 줄씩 타자 연습을 진행하는 .NET 8 WPF 앱입니다.

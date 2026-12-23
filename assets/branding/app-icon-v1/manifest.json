@@ -1,0 +1,49 @@
+{
+  "project": "typenG",
+  "version": 1,
+  "generator": "OpenAI built-in imagegen",
+  "prompt": "Use case: logo-brand. Asset type: final production square app icon, one icon only. Style: beautifully crafted modern app icon, crisp bold illustrated shapes, subtle sculptural depth, restrained soft lighting, high contrast, clean silhouette readable at 32 pixels, polished indie software identity. Composition: square 1:1 canvas, fully opaque colored background filling the entire canvas edge to edge, center the main emblem inside the middle 72 percent, generous consistent safe margin, no outer frame, no presentation mockup. No lettering, no words, no watermark, no tiny details, no collage, no multiple icons. Project context: typenG. Subject: three pleasing ivory keyboard keycaps and one bright vertical typing cursor, arranged as one compact recognizable typing symbol, representing a lightweight typing-practice overlay. Palette: deep indigo background, soft ivory keycaps, violet and electric mint cursor accent.",
+  "scope": "Branding artwork only; no application configuration or runtime changes.",
+  "files": [
+    {
+      "file": "apple-touch-icon.png",
+      "sha256": "65c818e42816855dd2c6ce26d5c00758d6b9c8253528aed4ac573e8a4fc61fdd"
+    },
+    {
+      "file": "icon-16.png",
+      "sha256": "a452b743098eaab20e0351553f46ae0c04ebae8a18cce7df8f47e3f5aef25158"
+    },
+    {
+      "file": "icon-192.png",
+      "sha256": "51c836d6efe2f09875c308f336af3f74eceaf701dee671a65c240baa56a6d671"
+    },
+    {
+      "file": "icon-256.png",
+      "sha256": "dcbf75ef2e9508db2fb2e5b7c6181e7fdf49764cd63d9361c53b174a4da55bb3"
+    },
+    {
+      "file": "icon-32.png",
+      "sha256": "fe17f1ada93ee946154c9859f6dbf7a9cde1771a717b518c657130c4016a4d2a"
+    },
+    {
+      "file": "icon-512.png",
+      "sha256": "79bfb8724cc12df2373bdc8a819b71d1afa0027d117a70cf022a32a0bbc75d0a"
+    },
+    {
+      "file": "icon-64.png",
+      "sha256": "56029485ade55c32b71c58fb1bcbddadbd573f08dc2b8bd0df5399d6eb36b50d"
+    },
+    {
+      "file": "icon.ico",
+      "sha256": "ba13b124e64e624f43c2207d1aa19929525b428203f885bb83b7891bdb50f268"
+    },
+    {
+      "file": "icon.png",
+      "sha256": "b5b6ada09717a15f15cb6fbc3e1ef9271d2b7ff984e933ee2892259825b89b0c"
+    },
+    {
+      "file": "source.png",
+      "sha256": "90a36d2d5babbfbb54296412aa56b758f8539fa9c2219d321110ebaa97baf95f"
+    }
+  ]
+}

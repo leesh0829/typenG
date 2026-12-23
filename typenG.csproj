@@ -1,5 +1,8 @@
 <Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
   <PropertyGroup>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <Product>typenG</Product>
+    <Version>1.0.1</Version>
     <OutputType>WinExe</OutputType>
     <TargetFramework>net8.0-windows</TargetFramework>
     <UseWPF>true</UseWPF>
@@ -11,5 +14,10 @@
     <None Update="passages.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="tests\**\*.cs" />
+    <EmbeddedResource Include="Updates\Apply-Update.ps1" LogicalName="InstalledUpdates.Apply-Update.ps1" />
+    <Resource Include="Assets\app.ico" />
   </ItemGroup>
 </Project>

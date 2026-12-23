@@ -1,6 +1,7 @@
 <Window x:Class="typenG.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Icon="/Assets/app.ico"
         Title="typenG"
         Topmost="True"
         WindowStyle="None"
@@ -27,6 +28,7 @@
             <Separator/>
             <MenuItem x:Name="ForegroundMenuItem" Header="글자 색상: 검정" Click="ForegroundMenuItem_OnClick"/>
             <Separator/>
+            <MenuItem x:Name="UpdateMenu" Header="업데이트 확인" Click="CheckUpdates_OnClick"/>
             <MenuItem Header="프로그램 종료" Click="ExitMenuItem_OnClick"/>
         </ContextMenu>
     </Window.ContextMenu>

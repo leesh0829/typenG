@@ -14,6 +14,9 @@ namespace typenG;
 
 public partial class MainWindow : Window
 {
+    private async void CheckUpdates_OnClick(object sender, RoutedEventArgs e)
+        => await ((App)System.Windows.Application.Current).Updates.CheckAsync(true);
+
     private readonly TypingEngine _engine = new();
     private readonly PassageProvider _passageProvider = new();
     private readonly DispatcherTimer _caretTimer;
@@ -49,6 +52,7 @@ public partial class MainWindow : Window
     public MainWindow()
     {
         InitializeComponent();
+        Loaded += async (_, _) => await ((App)System.Windows.Application.Current).Updates.CheckAsync(false);
         LogState("MainWindow initialized");
         LogState($"Log file path: {_logPath}");
 

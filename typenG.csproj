@@ -2,7 +2,7 @@
   <PropertyGroup>
     <ApplicationIcon>Assets\app.ico</ApplicationIcon>
     <Product>typenG</Product>
-    <Version>1.0.1</Version>
+    <Version>1.0.2</Version>
     <OutputType>WinExe</OutputType>
     <TargetFramework>net8.0-windows</TargetFramework>
     <UseWPF>true</UseWPF>

@@ -58,3 +58,10 @@ Visual Studio 또는 Rider에서 `typenG.csproj`를 열고 실행하면 됩니�
 - `TypingEngine.cs` (입력 판정/줄 상태/통계)
 - `PassageProvider.cs` (내장 문장 순환)
 - `Models/TypingStats.cs` (CPM/WPM/ACC 계산)
+
+
+## Windows 설치 마법사
+
+[Releases](https://github.com/leesh0829/typenG/releases)에서 **typenG-1.0.2-Setup.exe**를 내려받아 실행하세요. 설치 경로를 선택하면 시작 메뉴·바탕화면 바로가기와 Windows 앱 제거 항목이 등록됩니다. 기본 경로는 `%LOCALAPPDATA%\Programs\typenG`입니다.
+
+기존 앱은 정상 종료한 뒤 같은 설치 경로에 업데이트하세요. 재설치·제거는 설정과 사용자 데이터를 지우지 않습니다. 함께 있는 `typenG.exe`와 `update-windows.json`은 기존 자동 업데이트 호환용이며, 처음 설치할 때는 **Setup.exe**를 선택하세요.

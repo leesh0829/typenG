@@ -1,0 +1,14 @@
+{
+  "id": "typenG",
+  "name": "typenG",
+  "applicationId": "typenG",
+  "repository": "leesh0829/typenG",
+  "versionSource": "typenG.csproj",
+  "payload": "publish/typenG.exe",
+  "icon": "assets/app.ico",
+  "machineScope": false,
+  "output": "publish",
+  "executable": "typenG.exe",
+  "directory": "typenG",
+  "defaultFile": "passages.json"
+}
